@@ -1,5 +1,6 @@
 #include"calcfreq.h"
 #include"str.h"
+#include<stdlib.h>
 	
 dictionary* dic_init(int capacity) {
 	dictionary* dic = calloc(1,sizeof(dictionary));
